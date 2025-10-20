@@ -5,8 +5,8 @@ function updateUserNoMutation(user) {
 }
 
 function updateUser(user) {
-    let newObj = {}
-  for(let obj in user) {
+  let newObj = {};
+  for (let obj in user) {
     newObj[obj] = user[obj];
   }
   newObj.lastActive = false;
@@ -24,9 +24,9 @@ console.log(updateUserNoMutation(user));
 console.log(user);
 
 user2 = {
-    name: "username",
-    lastActive: true,
-}
+  name: "username",
+  lastActive: true,
+};
 
 console.log("Object Changed");
 console.log(user2);

@@ -5,4 +5,4 @@ function convertFn(num) {
 }
 
 convertFn(255);
-convertFn(105)
+convertFn(105);

@@ -1,9 +1,9 @@
 function checkArray(...parm) {
-    return Array.isArray(parm);
+  return Array.isArray(parm);
 }
 
 function restChecker(...rest) {
-    return Array.isArray(rest);
+  return Array.isArray(rest);
 }
 
 console.log(checkArray([]));

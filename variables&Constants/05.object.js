@@ -1,3 +1,3 @@
-const car = { model: 'Hyryder', color: 'red'};
+const car = { model: "Hyryder", color: "red" };
 car.color = "blue";
 console.log(car);

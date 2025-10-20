@@ -1,6 +1,6 @@
 function format(str) {
-    str = str.toLowerCase().replaceAll('!', "");
-    return str.replaceAll(' ', '');
+  str = str.toLowerCase().replaceAll("!", "");
+  return str.replaceAll(" ", "");
 }
 console.log(format(" Hello, World! "));
-console.log(format(" Hi @, EVeryone! "))
+console.log(format(" Hi @, EVeryone! "));
